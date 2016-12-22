@@ -1,4 +1,4 @@
-Ce qu’on aura besoin :
+{{{}}}Ce qu’on aura besoin :
 •	L’échiquier pourra être modélisé comme un tableau en variable globale à deux lignes et 26 colonnes dont on identifiera 4 parties :
 	-1ère colonne :
 		 avec compteur pions gagnés et compteur pions mangés
