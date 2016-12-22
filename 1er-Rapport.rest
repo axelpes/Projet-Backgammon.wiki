@@ -30,9 +30,13 @@
 
 Ce qu’il ne faut pas oublier :
 •	le jeu change quand tous nos pions sont dans les 6 dernières cases
+
 •	déplacement du deuxième pions après le déplacement du premier
+
 •	choses a vérifier : nb de pions en jeu, dans quelle partie
+
 •	si il y a un pion sorti ou pas
+
 •	double coup si on obtient un double
 
 
