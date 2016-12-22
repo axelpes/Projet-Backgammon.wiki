@@ -16,10 +16,15 @@
 		avec compteur pions gagnés et compteur pions mangés
 
 •	Fonction d’affichage échiquier
+
 •	modules : arbres, files, listes
+
 •	fonction tirage de dé
+
 •	fonction de vérification du placement du pion en fonction des règles et de la configuration actuelle de l’échiquier
+
 •	fonction intelligence artificielle (arbre min max)
+
 •	évaluation des coups
 
 
