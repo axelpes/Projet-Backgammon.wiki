@@ -33,20 +33,6 @@ Ce qu’il ne faut pas oublier :
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
  PSEUDO – CODE
 Fonction principale :
 					
