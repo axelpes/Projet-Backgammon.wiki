@@ -21,10 +21,10 @@ Nous avons 4 cas possibles (qui peuvent avoir lieu en même temps ou non) :
 * Déplacer dans la zone finale ZF (les 6 dernières cases)
 * Sortir un pion pour le mettre dans la case "gagné"
 
-Niveau 0 : Case vide ET hors ZF
-Niveau 1 : Case nous appartenant ET hors ZF
-Niveau 2 : Case vide ET dans ZF
-Niveau 3 : Case nous appartenant ET dans ZF
-Niveau 4 : Manger ET hors ZF
-Niveau 5 : Manger ET dans ZF
-Niveau 6 : Gagner un pion
+* Niveau 0 : Case vide ET hors ZF
+* Niveau 1 : Case nous appartenant ET hors ZF
+* Niveau 2 : Case vide ET dans ZF
+* Niveau 3 : Case nous appartenant ET dans ZF
+* Niveau 4 : Manger ET hors ZF
+* Niveau 5 : Manger ET dans ZF
+* Niveau 6 : Gagner un pion
