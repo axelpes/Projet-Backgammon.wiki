@@ -1,5 +1,7 @@
 Durant ces derniers jours, nous avons terminé l'affichage de notre plateau, qui indiquera le nombre de pions avec un chiffre de couleur (pour différiencier les joueurs). Nous avons aussi crée différentes fonctions permettant le fonctionnement du jeu. (ex : fonction d'ajustement des coordonnées entre celles rentrées par l'utilisateur et celles utilisées dans notre tableau + d'autres fonctions)
 
+PS : TOUT est dans le fichier main.c (le reste est ne sert à rien pour l'instant)
+
 # Analyse
 
 Nous allons créer un BACK TRACK qui sera appelée à chaque fois que l'ordinateur devra jouer. Lorsque le joueur jouera, cela sera vérifié par la fonction verif_regles. 
