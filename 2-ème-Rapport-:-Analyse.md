@@ -21,6 +21,8 @@ Nous avons 4 cas possibles (qui peuvent avoir lieu en même temps ou non) :
 * Déplacer dans la zone finale ZF (les 6 dernières cases)
 * Sortir un pion pour le mettre dans la case "gagné"
 
+L'ordre de priorité serait :
+
 * Niveau 0 : Case vide ET hors ZF
 * Niveau 1 : Case nous appartenant ET hors ZF
 * Niveau 2 : Case vide ET dans ZF
