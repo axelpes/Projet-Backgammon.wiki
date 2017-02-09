@@ -98,8 +98,8 @@ Nous avons eu besoin de trois tableaux de même taille (10 000):<br/>
 **_Prend en paramètre :_** 	aucun<br/>
 **_Renvoi :_** 	un coup   (le coup qui sera joué par l’ordinateur)<br/><br/>
 On a lancé les dés donc on a 2 valeurs.<br/>
-On appelle la fonction trouve_coups_dés. Ces coups seront rangés dans le tableau après vérification.<br/>
-Boucle tant qu’on n’a pas fait tous les coups possibles
+On appelle la fonction trouve_coups_dés. Ces coups seront rangés dans le tableau après vérification.<br/><br/>
+Boucle tant qu’on n’a pas fait tous les coups possibles:
 * Jouer 
     * On appelle la fonction IA (avec temporaire initialisée à moins l’infini car on cherche à connaitre la première réponse du joueur) qui permettra de remplir les cases du tableau évaluations 
 * déjouer<br/>
@@ -107,4 +107,21 @@ Après avoir toutes les évaluations pour chaque coup en fonction des dés.<br/>
 
 On prend le minimum du tableau parce que l’ordinateur veut minimiser l’évaluation.<br/>
 Enfin, on retourne ce coup.
+***
+### Fonction IA :<br/>
+**_Prend en paramètre :_** 	int profondeur et temporaire<br/>
+**_Renvoie :_**	une évaluation de l’échiquier (float)<br/><br/>
+A chaque profondeur on change de joueur 0/1.<br/><br/> 
+Si on n’a pas attend la profondeur max=2 :
+* Prof =0 : On recherche les coups possibles du joueur (qui recherche à maximiser l’évaluation) grâce à la fonction trouve_coups.<br/>
+> Tant qu’on n’a pas fait tous les coups possibles:
+jouer
+On rappelle la fonction IA (récursion), on recherche les coups possibles de l’ordinateur (prof=1)
+Déjouer
+Temporaire prend le max entre sa propre valeur et la nouvelle évaluation, si la profondeur est paire, ou le min pour une profondeur impaire. Ainsi à chaque profondeur on prend soit le min soit le max.
+
+Lorsque Prof==2
+	On évalue l’échiquier.
+Fin IA  
+
 
