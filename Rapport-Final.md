@@ -39,6 +39,6 @@ La fonction est utilisée par l’IA, afin de donner les coups directement possi
 ***
 **Fonction trouve_coups :**<br/>
 **_Prend en paramètre :_** 	le pointeur sur le tableau de coups possibles<br/>
-**_Renvoi :_**	modifie le tableau « coups possibles » en donnant tous les coups possibles<br/> 
+**_Renvoi :_**	modifie le tableau « coups possibles » en donnant tous les coups possibles<br/> <br/> 
 La fonction est utilisée par le joueur et par l’IA à la profondeur 2 et 3 (prof=1, prof=2). Elle fonctionne pareille que la fonction trouve_coups_dés, sauf qu’elle recherche les coups possibles pour toutes les combinaisons de dés possibles.
 ***
