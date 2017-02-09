@@ -60,7 +60,7 @@ Pour ces calculs il a fallu prendre en compte le sens de déplacement des joueur
 **Prend en paramètre :** 	 int rang<br/> 
 **Renvoi :**	int rang du pion suivant<br/>
 La fonction recherche le pion qui appartient au joueur en cours à partir d’une coordonnée.
-> Pour le joueur, la fonction recherche en décroissant cette coordonnée, jusqu’à tomber sur un positif.`
+Pour le joueur, la fonction recherche en décroissant cette coordonnée, jusqu’à tomber sur un positif.`
  Pour l’ordinateur, elle recherche en augmentant cette coordonnée, jusqu’à tomber sur un négatif.`
 ***
 ### Fonction vérif_règle :<br/>
