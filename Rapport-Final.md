@@ -50,7 +50,7 @@ La fonction est utilisée par le joueur et par l’IA à la profondeur 2 et 3 (p
 ### Fonction Evaluation :
 **_Prend en paramètre :_** 	aucun<br/>
 **_Renvoi :_**	l’évaluation de l’échiquier (float)<br/><br/>
-La note est égale à la progression du joueur moins la progression de l’ordinateur. Ainsi elle est égale à zéro à l’initialisation de l’échiquier.<br/>
+La note est égale à la progression du joueur moins la progression de l’ordinateur. Ainsi elle est égale à zéro à l’initialisation de l’échiquier.<br/><br/>
 **La logique :** <br/> 
 * Plus le joueur gagne, plus l’évaluation augmente 
 * Plus l’ordinateur perd, plus l’évaluation augmente<br/>
@@ -92,4 +92,6 @@ Nous avons eu besoin de trois tableaux de même taille (10 000):<br/>
     * Le 2ème définit par la fonction trouve_coups qui contient tous les coups possibles en fonction des combinaisons de dés et du placement des pions soit du joueur, soit de l’ordinateur.
  
 * Evaluations :	contiendra les évaluations de l’échiquier, pour chaque coups possibles, à la suite du backtrack.
+***
+### Fonction ordi_joue:<br/>
 
