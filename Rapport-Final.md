@@ -49,9 +49,11 @@ La note est égale à la progression du joueur moins la progression de l’ordin
 _La logique :_ <br/> 
 * Plus le joueur gagne, plus l’évaluation augmente 
 * Plus l’ordinateur perd, plus l’évaluation augmente<br/>
-Et inversement.<br/><br/>
-_Calcul :_<br/>
-<br/>*  Pour chaque joueur 0/1 on donne le rang moyen des pions
+Et inversement.<br/>
+<br/>
+_Calcul :_
+<br/>
+*  Pour chaque joueur 0/1 on donne le rang moyen des pions
 *  A partir de ce rang moyen on donne un pourcentage de progression
 *  Le résultat est alors la soustraction du pourcentage du joueur par celui de l’ordinateur
 Pour ces calculs il a fallu prendre en compte le sens de déplacement des joueurs. En effet le jouer se déplace vers le haut et inversement pour l’ordinateur.
