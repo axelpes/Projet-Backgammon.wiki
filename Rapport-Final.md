@@ -22,7 +22,7 @@ Pour l’affichage nous avons choisi de représenter le joueur en rouge où l’
 * Int coordonné pion 1	et  int déplacement 1 (1er dé)
 * Int coordonné pion 2	et  int déplacement 2 (2ème dé) 
 
-**Ensemble de coups :** Tableau de coup, Taille 1000
+**Ensemble de coups :** Tableau de coup, Taille 1000<br/>
 Elle sera utile pour l’IA afin de conserver toutes les évaluations pour sélectionner le meilleur coup.
 
 **Variable joueur_actif :**  int booléen en globale
@@ -34,6 +34,6 @@ Elle sera utile pour l’IA afin de conserver toutes les évaluations pour séle
 ## Fonctions annexe à l’IA
 **Fonction trouve_coups_dés :**
 ***
-**_Prend en paramètre :_** 	le pointeur sur le tableau de coups possibles 
-<br/>**_Renvoie :_**	modifie le tableau « coups possibles » en donnant tous les coups possibles à partir des dés qui sont tirés.
+**_Prend en paramètre :_** 	le pointeur sur le tableau de coups possibles<br/> 
+**_Renvoie :_**	modifie le tableau « coups possibles » en donnant tous les coups possibles à partir des dés qui sont tirés.<br/>
 La fonction est utilisée par l’IA, afin de donner les coups directement possibles grâce possible. Elle utilisera donc la fonction vérifie_regles, pour valider ces coups. La fonction rechercher_pion est aussi utilisée pour trouver les pions à déplacer. Enfin, Les coups seront rangés dans le tableau coups_possibles.
