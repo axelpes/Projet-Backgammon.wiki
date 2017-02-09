@@ -45,11 +45,11 @@ La fonction est utilisée par le joueur et par l’IA à la profondeur 2 et 3 (p
 ### Fonction Evaluation :
 **_Prend en paramètre :_** 	aucun<br/>
 **_Renvoi :_**	l’évaluation de l’échiquier (float)<br/>
-La note est égale à la progression du joueur moins la progression de l’ordinateur. Ainsi elle est égale à zéro à l’initialisation de l’échiquier.<br/> 
+La note est égale à la progression du joueur moins la progression de l’ordinateur. Ainsi elle est égale à zéro à l’initialisation de l’échiquier.<br/><br/> 
 _La logique :_ <br/> 
 * Plus le joueur gagne, plus l’évaluation augmente 
 * Plus l’ordinateur perd, plus l’évaluation augmente<br/>
-Et inversement.<br/>
+Et inversement.<br/><br/>
 _Calcul :_
 * Pour chaque joueur 0/1 on donne le rang moyen des pions
 * A partir de ce rang moyen on donne un pourcentage de progression
