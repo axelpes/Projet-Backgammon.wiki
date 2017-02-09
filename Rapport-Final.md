@@ -49,7 +49,7 @@ La note est égale à la progression du joueur moins la progression de l’ordin
 **La logique :** <br/> 
 `Plus le joueur gagne, plus l’évaluation augmente`<br/> 
 `Plus l’ordinateur perd, plus l’évaluation augmente`<br/>
-Et inversement.<br/>
+Et inversement.<br/><br/>
 **Calcul :**<br/>
 `Pour chaque joueur 0/1 on donne le rang moyen des pions`<br/>
 `A partir de ce rang moyen on donne un pourcentage de progression`<br/>
@@ -58,16 +58,29 @@ Pour ces calculs il a fallu prendre en compte le sens de déplacement des joueur
 ***
 ### Rechercher pion :<br/>
 **Prend en paramètre :** 	 int rang<br/> 
-**Renvoi :**	int rang du pion suivant<br/>
-La fonction recherche le pion qui appartient au joueur en cours à partir d’une coordonnée.<br/> 
+**Renvoi :**	int rang du pion suivant<br/><br/>
+La fonction recherche le pion qui appartient au joueur en cours à partir d’une coordonnée.<br/><br/> 
 `Pour le joueur, la fonction recherche en décroissant cette coordonnée, jusqu’à tomber sur un positif.`<br/> 
 `Pour l’ordinateur, elle recherche en augmentant cette coordonnée, jusqu’à tomber sur un négatif.`<br/> 
 ***
-### Fonction vérif_règle :<br/>
+### Fonction vérifie_règles :<br/>
 **_Prend en paramètre :_** 	un coup<br/>
 **_Renvoi :_**	booléen  0 pour faux ou 1 pour vrai<br/><br/>
 Pour chaque pion  (en fonction du joueur0/1) on teste :<br/>
-`Est-ce qu’il dépasse le tableau ?`<br/>
-`Est-ce qu’il appartient au joueur en cours ?`<br/>
-`Est-ce que la case est occupée par un seul pion adverse ?`<br/>
+* Est-ce qu’il dépasse le tableau ?<br/>
+* Est-ce qu’il appartient au joueur en cours ?<br/>
+* Est-ce que la case est occupée par un seul pion adverse ?<br/>
+
 ***
+### Fonctions jouer et déjouer:<br/>
+**Prend en paramètre :** 	un coup<br/>
+**Renvoi :**	void (modifie l’échiquier)<br/><br/>
+Une fonction joue ou déjoue le coup en modifiant l’échiquier. Ces fonctions sont utilisées par l’IA ainsi que dans le gameplay. Ainsi l’IA joue réellement le coup même si le joueur ne le voit pas.
+
+## Intelligence Artificielle
+Nous avons eu besoin de trois tableaux de même taille (10 000):<br/>
+* 2 tableaux Coups_possibles :<br/>	
+`le 1er définit par la fonction trouve_coups_des qui contient les coups qui peuvent être joués par l’ordinateur en fonction des dés.`<br/>
+`Le 2ème définit par la fonction trouve_coups qui contient tous les coups possibles en fonction des combinaisons de dés et du placement des pions soit du joueur, soit de l’ordinateur.` 
+* Evaluations :	contiendra les évaluations de l’échiquier, pour chaque coups possibles, à la suite du backtrack.
+
