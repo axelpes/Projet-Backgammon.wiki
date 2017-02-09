@@ -48,7 +48,7 @@ La fonction est utilisée par le joueur et par l’IA à la profondeur 2 et 3 (p
 La note est égale à la progression du joueur moins la progression de l’ordinateur. Ainsi elle est égale à zéro à l’initialisation de l’échiquier.<br/><br/> 
 _La logique :_ <br/> 
  * Plus le joueur gagne, plus l’évaluation augmente 
- * Plus l’ordinateur perd, plus l’évaluation augmente<br/>
+ * Plus l’ordinateur perd, plus l’évaluation augmente
 Et inversement.
 _Calcul :_
 Pour chaque joueur 0/1 on donne le rang moyen des pions
