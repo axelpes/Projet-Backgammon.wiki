@@ -118,7 +118,7 @@ Si on n’a pas attend la profondeur max=2 :
 * Tant qu’on n’a pas fait tous les coups possibles:
     * jouer
         * On rappelle la fonction IA (récursion), on recherche les coups possibles de l’ordinateur (prof=1)
-    * Déjouer
+    * Déjouer<br/>
         Temporaire prend le max entre sa propre valeur et la nouvelle évaluation, si la profondeur est paire, ou le min pour une profondeur impaire. Ainsi à chaque profondeur on prend soit le min soit le max.
 
 Lorsque Prof==2
