@@ -47,8 +47,8 @@ La fonction est utilisée par le joueur et par l’IA à la profondeur 2 et 3 (p
 **_Renvoi :_**	l’évaluation de l’échiquier (float)<br/>
 La note est égale à la progression du joueur moins la progression de l’ordinateur. Ainsi elle est égale à zéro à l’initialisation de l’échiquier.<br/><br/> 
 **La logique :** <br/> 
-- Plus le joueur gagne, plus l’évaluation augmente<br/> 
-- Plus l’ordinateur perd, plus l’évaluation augmente<br/>
+- Plus le joueur gagne, plus l’évaluation augmente - <br/> 
+- Plus l’ordinateur perd, plus l’évaluation augmente - <br/>
 Et inversement.<br/>
 **Calcul :**<br/>
 - Pour chaque joueur 0/1 on donne le rang moyen des pions<br/>
