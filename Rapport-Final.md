@@ -37,8 +37,8 @@ Elle sera utile pour l’IA afin de conserver toutes les évaluations pour séle
 **_Renvoie :_**	modifie le tableau « coups possibles » en donnant tous les coups possibles à partir des dés qui sont tirés.<br/><br/> 
 La fonction est utilisée par l’IA, afin de donner les coups directement possibles grâce possible. Elle utilisera donc la fonction vérifie_regles, pour valider ces coups. La fonction rechercher_pion est aussi utilisée pour trouver les pions à déplacer. Enfin, Les coups seront rangés dans le tableau coups_possibles.
 ***
-### Fonction trouve_coups :<br/>
-_Prend en paramètre :_ 	le pointeur sur le tableau de coups possibles<br/>
-_Renvoi :_	modifie le tableau « coups possibles » en donnant tous les coups possibles<br/> <br/> 
+### Fonction trouve_coups :
+**_Prend en paramètre :_**	le pointeur sur le tableau de coups possibles<br/>
+**_Renvoi :_**	modifie le tableau « coups possibles » en donnant tous les coups possibles<br/> <br/> 
 La fonction est utilisée par le joueur et par l’IA à la profondeur 2 et 3 (prof=1, prof=2). Elle fonctionne pareille que la fonction trouve_coups_dés, sauf qu’elle recherche les coups possibles pour toutes les combinaisons de dés possibles.
 ***
