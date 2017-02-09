@@ -47,27 +47,27 @@ La fonction est utilisée par le joueur et par l’IA à la profondeur 2 et 3 (p
 **_Renvoi :_**	l’évaluation de l’échiquier (float)<br/>
 La note est égale à la progression du joueur moins la progression de l’ordinateur. Ainsi elle est égale à zéro à l’initialisation de l’échiquier.<br/><br/> 
 **La logique :** <br/> 
-Plus le joueur gagne, plus l’évaluation augmente<br/> 
-Plus l’ordinateur perd, plus l’évaluation augmente<br/>
+`Plus le joueur gagne, plus l’évaluation augmente`<br/> 
+`Plus l’ordinateur perd, plus l’évaluation augmente`<br/>
 Et inversement.<br/>
 **Calcul :**<br/>
-Pour chaque joueur 0/1 on donne le rang moyen des pions<br/>
-A partir de ce rang moyen on donne un pourcentage de progression<br/>
-Le résultat est alors la soustraction du pourcentage du joueur par celui de l’ordinateur<br/><br/>
+`Pour chaque joueur 0/1 on donne le rang moyen des pions`<br/>
+`A partir de ce rang moyen on donne un pourcentage de progression`<br/>
+`Le résultat est alors la soustraction du pourcentage du joueur par celui de l’ordinateur`<br/><br/>
 Pour ces calculs il a fallu prendre en compte le sens de déplacement des joueurs. En effet le jouer se déplace vers le haut et inversement pour l’ordinateur.
 ***
 ### Rechercher pion :<br/>
 **Prend en paramètre :** 	 int rang<br/> 
 **Renvoi :**	int rang du pion suivant<br/>
 La fonction recherche le pion qui appartient au joueur en cours à partir d’une coordonnée.<br/> 
-`Pour le joueur, la fonction recherche en décroissant cette coordonnée, jusqu’à tomber sur un positif.<br/> `
+`Pour le joueur, la fonction recherche en décroissant cette coordonnée, jusqu’à tomber sur un positif.`<br/> 
 `Pour l’ordinateur, elle recherche en augmentant cette coordonnée, jusqu’à tomber sur un négatif.`<br/> 
 ***
 ### Fonction vérif_règle :<br/>
 **_Prend en paramètre :_** 	un coup<br/>
 **_Renvoi :_**	booléen  0 pour faux ou 1 pour vrai<br/><br/>
 Pour chaque pion  (en fonction du joueur0/1) on teste :<br/>
-Est-ce qu’il dépasse le tableau ?<br/>
-Est-ce qu’il appartient au joueur en cours ?<br/>
-Est-ce que la case est occupée par un seul pion adverse ?<br/>
+`Est-ce qu’il dépasse le tableau ?`<br/>
+`Est-ce qu’il appartient au joueur en cours ?`<br/>
+`Est-ce que la case est occupée par un seul pion adverse ?`<br/>
 ***
