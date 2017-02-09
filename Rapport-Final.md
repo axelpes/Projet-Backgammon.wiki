@@ -50,7 +50,7 @@ _La logique :_ <br/>
 * Plus le joueur gagne, plus l’évaluation augmente 
 * Plus l’ordinateur perd, plus l’évaluation augmente
 <br/>Et inversement. 
-_Calcul :_<br/> 
+<br/>_Calcul :_ 
 * Pour chaque joueur 0/1 on donne le rang moyen des pions
 * A partir de ce rang moyen on donne un pourcentage de progression
 * Le résultat est alors la soustraction du pourcentage du joueur par celui de l’ordinateur
