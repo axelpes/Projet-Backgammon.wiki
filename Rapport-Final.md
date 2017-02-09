@@ -114,6 +114,7 @@ Enfin, on retourne ce coup.
 A chaque profondeur on change de joueur 0/1.<br/><br/> 
 Si on n’a pas attend la profondeur max=2 :
 * Prof =0 : On recherche les coups possibles du joueur (qui recherche à maximiser l’évaluation) grâce à la fonction trouve_coups.<br/>
+
 > Tant qu’on n’a pas fait tous les coups possibles:
 jouer
 On rappelle la fonction IA (récursion), on recherche les coups possibles de l’ordinateur (prof=1)
