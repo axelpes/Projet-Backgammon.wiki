@@ -11,7 +11,7 @@ Ce rapport portera sur le projet Backgammon réalisé par Axel Pescha et Méliss
 # Algorithme
 Pour l’affichage nous avons choisi de représenter le joueur en rouge où l’arrivée se situe en haut et l’ordinateur en blanc dont l’arrivée est en bas. De plus, pour le visuel nous avons affiché en deux lignes l’échiquier, une fonction ajustement_coord sert à ajuster les coordonnées rentrées par le joueur, pour qu’elles correspondent au tableau. Les pions gagnés sont affichés dans les cases à droite et les pions mangés en dessous de l’échiquier.
 ## Structures de données
-``**Échiquier :**  représenté par un tableau d'int    variable globale
+> **Échiquier :**  représenté par un tableau d'int    variable globale
 * Négatif: Ordinateur (joueur 0)
 * Positif: joueur (joueur 1)
 
