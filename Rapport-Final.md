@@ -92,6 +92,7 @@ Nous avons eu besoin de trois tableaux de même taille (10 000):<br/>
     * Le 2ème définit par la fonction trouve_coups qui contient tous les coups possibles en fonction des combinaisons de dés et du placement des pions soit du joueur, soit de l’ordinateur.
  
 * Evaluations :	contiendra les évaluations de l’échiquier, pour chaque coups possibles, à la suite du backtrack.
+
 ***
 ### Fonction ordi_joue:<br/>
 **_Prend en paramètre :_** 	aucun<br/>
