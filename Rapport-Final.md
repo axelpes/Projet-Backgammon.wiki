@@ -15,20 +15,20 @@ Pour l’affichage nous avons choisi de représenter le joueur en rouge où l’
 * Négatif: Ordinateur (joueur 0)
 * Positif: joueur (joueur 1)
 
-**Cases d’arrivée et cases de pions mangés :**    variable globale
+> **Cases d’arrivée et cases de pions mangés :**    variable globale
 * 2 int chacune pour chaque joueur
 
-**Coup :** modélisé par une structure de 4 int
+> **Coup :** modélisé par une structure de 4 int
 * Int coordonné pion 1	et  int déplacement 1 (1er dé)
 * Int coordonné pion 2	et  int déplacement 2 (2ème dé) 
 
-**Ensemble de coups :** Tableau de coup, Taille 1000<br/>
+> **Ensemble de coups :** Tableau de coup, Taille 1000<br/>
 Elle sera utile pour l’IA afin de conserver toutes les évaluations pour sélectionner le meilleur coup.
 
-**Variable joueur_actif :**  int booléen en globale
+> **Variable joueur_actif :**  int booléen en globale
 * Joueur 0 / joueur 1
 
-**Couple de dés :**
+> **Couple de dés :**
 * Int dé 1 / int dé 2
 
 ## Fonctions annexe à l’IA
