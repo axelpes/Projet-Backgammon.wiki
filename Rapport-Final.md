@@ -15,18 +15,23 @@ Pour l’affichage nous avons choisi de représenter le joueur en rouge où l’
 * Négatif: Ordinateur (joueur 0)
 * Positif: joueur (joueur 1)<br/>
 
+
 **Cases d’arrivée et cases de pions mangés :**    variable globale
 * 2 int chacune pour chaque joueur<br/>
+
 
 **Coup :** modélisé par une structure de 4 int
 * Int coordonné pion 1	et  int déplacement 1 (1er dé)
 * Int coordonné pion 2	et  int déplacement 2 (2ème dé)<br/> 
 
+
 **Ensemble de coups :** Tableau de coup, Taille 1000<br/>
 Elle sera utile pour l’IA afin de conserver toutes les évaluations pour sélectionner le meilleur coup.<br/>
 
+
 **Variable joueur_actif :**  int booléen en globale
 * Joueur 0 / joueur 1<br/>
+
 
 **Couple de dés :**
 * Int dé 1 / int dé 2<br/>
@@ -53,17 +58,20 @@ Et inversement.<br/>
 
 
 **Calcul :**<br/>
-`Pour chaque joueur 0/1 on donne le rang moyen des pions`<br/>
-`A partir de ce rang moyen on donne un pourcentage de progression`<br/>
-`Le résultat est alors la soustraction du pourcentage du joueur par celui de l’ordinateur`<br/><br/>
+* Pour chaque joueur 0/1 on donne le rang moyen des pions
+* A partir de ce rang moyen on donne un pourcentage de progression
+* Le résultat est alors la soustraction du pourcentage du joueur par celui de l’ordinateur<br/><br/>
+
+
 Pour ces calculs il a fallu prendre en compte le sens de déplacement des joueurs. En effet le jouer se déplace vers le haut et inversement pour l’ordinateur.
 ***
 ### Rechercher pion :<br/>
 **Prend en paramètre :** 	 int rang<br/> 
 **Renvoi :**	int rang du pion suivant<br/><br/>
 La fonction recherche le pion qui appartient au joueur en cours à partir d’une coordonnée.<br/><br/> 
-`Pour le joueur, la fonction recherche en décroissant cette coordonnée, jusqu’à tomber sur un positif.`<br/> 
-`Pour l’ordinateur, elle recherche en augmentant cette coordonnée, jusqu’à tomber sur un négatif.`<br/> 
+* Pour le joueur, la fonction recherche en décroissant cette coordonnée, jusqu’à tomber sur un positif. 
+* Pour l’ordinateur, elle recherche en augmentant cette coordonnée, jusqu’à tomber sur un négatif.<br/> 
+
 ***
 ### Fonction vérifie_règles :<br/>
 **_Prend en paramètre :_** 	un coup<br/>
@@ -82,7 +90,8 @@ Une fonction joue ou déjoue le coup en modifiant l’échiquier. Ces fonctions 
 ## Intelligence Artificielle
 Nous avons eu besoin de trois tableaux de même taille (10 000):<br/>
 * 2 tableaux Coups_possibles :<br/>	
-`le 1er définit par la fonction trouve_coups_des qui contient les coups qui peuvent être joués par l’ordinateur en fonction des dés.`<br/>
-`Le 2ème définit par la fonction trouve_coups qui contient tous les coups possibles en fonction des combinaisons de dés et du placement des pions soit du joueur, soit de l’ordinateur.` 
+    le 1er définit par la fonction trouve_coups_des qui contient les coups qui peuvent être joués par l’ordinateur en fonction des dés.<br/>
+    Le 2ème définit par la fonction trouve_coups qui contient tous les coups possibles en fonction des combinaisons de dés et du placement des pions soit du joueur, soit de l’ordinateur.
+ 
 * Evaluations :	contiendra les évaluations de l’échiquier, pour chaque coups possibles, à la suite du backtrack.
 
