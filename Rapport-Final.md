@@ -33,8 +33,7 @@ Elle sera utile pour l’IA afin de conserver toutes les évaluations pour séle
 
 ## Fonctions annexe à l’IA
 **Fonction trouve_coups_dés :**
-
 ***
 **_Prend en paramètre :_** 	le pointeur sur le tableau de coups possibles 
-**_Renvoie :_**	modifie le tableau « coups possibles » en donnant tous les coups possibles à partir des dés qui sont tirés.
+</br>**_Renvoie :_**	modifie le tableau « coups possibles » en donnant tous les coups possibles à partir des dés qui sont tirés.
 La fonction est utilisée par l’IA, afin de donner les coups directement possibles grâce possible. Elle utilisera donc la fonction vérifie_regles, pour valider ces coups. La fonction rechercher_pion est aussi utilisée pour trouver les pions à déplacer. Enfin, Les coups seront rangés dans le tableau coups_possibles.
