@@ -65,9 +65,9 @@ La fonction recherche le pion qui appartient au joueur en cours à partir d’un
 ***
 ### Fonction vérif_règle :<br/>
 **_Prend en paramètre :_** 	un coup<br/>
-**_Renvoi :_**	booléen  0 pour faux ou 1 pour vrai<br/>
+**_Renvoi :_**	booléen  0 pour faux ou 1 pour vrai<br/><br/>
 Pour chaque pion  (en fonction du joueur0/1) on teste :<br/>
-* Est-ce qu’il dépasse le tableau ?
-* Est-ce qu’il appartient au joueur en cours ?
-* Est-ce que la case est occupée par un seul pion adverse ?
+Est-ce qu’il dépasse le tableau ?<br/>
+Est-ce qu’il appartient au joueur en cours ?<br/>
+Est-ce que la case est occupée par un seul pion adverse ?<br/>
 ***
