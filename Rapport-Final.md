@@ -13,28 +13,23 @@ Pour l’affichage nous avons choisi de représenter le joueur en rouge où l’
 ## Structures de données
 **Échiquier :**  représenté par un tableau d'int    variable globale
 * Négatif: Ordinateur (joueur 0)
-* Positif: joueur (joueur 1)
-
+* Positif: joueur (joueur 1)<br/>
 
 **Cases d’arrivée et cases de pions mangés :**    variable globale
-* 2 int chacune pour chaque joueur
-
+* 2 int chacune pour chaque joueur<br/>
 
 **Coup :** modélisé par une structure de 4 int
 * Int coordonné pion 1	et  int déplacement 1 (1er dé)
-* Int coordonné pion 2	et  int déplacement 2 (2ème dé) 
-
+* Int coordonné pion 2	et  int déplacement 2 (2ème dé)<br/> 
 
 **Ensemble de coups :** Tableau de coup, Taille 1000<br/>
-Elle sera utile pour l’IA afin de conserver toutes les évaluations pour sélectionner le meilleur coup.
-
+Elle sera utile pour l’IA afin de conserver toutes les évaluations pour sélectionner le meilleur coup.<br/>
 
 **Variable joueur_actif :**  int booléen en globale
-* Joueur 0 / joueur 1
-
+* Joueur 0 / joueur 1<br/>
 
 **Couple de dés :**
-* Int dé 1 / int dé 2
+* Int dé 1 / int dé 2<br/>
 
 ## Fonctions annexe à l’IA
 **Fonction trouve_coups_dés :**<br/>
@@ -46,3 +41,4 @@ La fonction est utilisée par l’IA, afin de donner les coups directement possi
 **_Prend en paramètre :_** 	le pointeur sur le tableau de coups possibles<br/>
 **_Renvoi :_**	modifie le tableau « coups possibles » en donnant tous les coups possibles<br/> 
 La fonction est utilisée par le joueur et par l’IA à la profondeur 2 et 3 (prof=1, prof=2). Elle fonctionne pareille que la fonction trouve_coups_dés, sauf qu’elle recherche les coups possibles pour toutes les combinaisons de dés possibles.
+***
