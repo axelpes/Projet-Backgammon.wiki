@@ -97,12 +97,12 @@ Nous avons eu besoin de trois tableaux de même taille (10 000):<br/>
 **_Prend en paramètre :_** 	aucun<br/>
 **_Renvoi :_** 	un coup   (le coup qui sera joué par l’ordinateur)<br/><br/>
 On a lancé les dés donc on a 2 valeurs.<br/>
-On appelle la fonction trouve_coups_dés. Ces coups seront rangés dans le tableau après vérification.<br/><br/>
+On appelle la fonction trouve_coups_dés. Ces coups seront rangés dans le tableau après vérification.<br/>
 > Boucle tant qu’on n’a pas fait tous les coups possibles
-* Jouer 
-    * On appelle la fonction IA (avec temporaire initialisée à moins l’infini car on cherche à connaitre la première réponse du joueur) qui permettra de remplir les cases du tableau évaluations 
-* déjouer<br/>
-Après avoir toutes les évaluations pour chaque coup en fonction des dés.<br/>
+    * Jouer 
+        * On appelle la fonction IA (avec temporaire initialisée à moins l’infini car on cherche à connaitre la première réponse du joueur) qui permettra de remplir les cases du tableau évaluations 
+    * déjouer<br/>
+    Après avoir toutes les évaluations pour chaque coup en fonction des dés.<br/>
 
 On prend le minimum du tableau parce que l’ordinateur veut minimiser l’évaluation.<br/>
 Enfin, on retourne ce coup.
