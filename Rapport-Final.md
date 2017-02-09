@@ -102,7 +102,7 @@ On appelle la fonction trouve_coups_dés. Ces coups seront rangés dans le table
     * Jouer 
         * On appelle la fonction IA (avec temporaire initialisée à moins l’infini car on cherche à connaitre la première réponse du joueur) qui permettra de remplir les cases du tableau évaluations 
     * déjouer<br/>
-    Après avoir toutes les évaluations pour chaque coup en fonction des dés.<br/>
+>   Après avoir toutes les évaluations pour chaque coup en fonction des dés.<br/>
 
 On prend le minimum du tableau parce que l’ordinateur veut minimiser l’évaluation.<br/>
 Enfin, on retourne ce coup.
