@@ -53,5 +53,12 @@ Et inversement.<br/><br/>
 _Calcul :_<br/>
 *  Pour chaque joueur 0/1 on donne le rang moyen des pions
 *  A partir de ce rang moyen on donne un pourcentage de progression
-*  Le résultat est alors la soustraction du pourcentage du joueur par celui de l’ordinateur
+*  Le résultat est alors la soustraction du pourcentage du joueur par celui de l’ordinateur<br/>
 Pour ces calculs il a fallu prendre en compte le sens de déplacement des joueurs. En effet le jouer se déplace vers le haut et inversement pour l’ordinateur.
+***
+### Rechercher pion :<br/>
+**Prend en paramètre :** 	 int rang<br/> 
+**Renvoi :**	int rang du pion suivant<br/>
+La fonction recherche le pion qui appartient au joueur en cours à partir d’une coordonnée.
+* Pour le joueur, la fonction recherche en décroissant cette coordonnée, jusqu’à tomber sur un positif.
+* Pour l’ordinateur, elle recherche en augmentant cette coordonnée, jusqu’à tomber sur un négatif.
