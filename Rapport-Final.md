@@ -155,6 +155,7 @@ La fonction Evaluation:
 
 L'élaboration de ce projet nous a permit de:
 * développer notre capacité à travailler en binôme.
+* découvrir ce jeu complexe
 * de comprendre grâce à l’implémentation le backtrack et min/max.
 * comprendre le principe de l'IA.
 * prendre conscience de l'importance de la première phase de réflexion et d'élaboration de la structure de l'algorithme. Cette phase consiste à déterminer les structures de données et le premier algorithme.
