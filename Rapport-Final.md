@@ -135,8 +135,16 @@ Tested & Approuved
 Tested & Approuved
 * La fonction déjouer ne fonctionne pas. Cela provoque l'échec du backtrack. En effet, on n'arrive pas à revenir à la configuration de l'échiquier précédant l'appel de la fonction backtrack. Cela fausse tous les compteurs de l'échiquier. Ce problème est survenu lors de l'ajout de la gestion des pions mangés.
 * La fonction IA (Le Backtrack) est normalement correcte puisqu'elle fonctionnait avant l'ajout de la gestion des pions mangés.
+
 # Les difficultés rencontrées et les points forts du projet
-  
+
+**Difficultés résolues:**
+* Lors de la programmation de l’IA : 
+    * la 1ère difficulté a été de se souvenir des coups joués par l’ordinateur avec les dés. Ainsi nous avons pris le parti de faire une fonction pour l’ordinateur qui fera alors appel à l’IA pour trouver les évaluations pour chaque coup.
+    * La 2ème difficulté a été de géré la temporaire pour se souvenir de l’évaluation précédente et ainsi faire le min ou le max en fonction de la profondeur. Nous avons donc eu besoin de l’initialiser à moins l’infini et de la passer en paramètre dans l’IA.
+
+ 
+ 
 
 
 
