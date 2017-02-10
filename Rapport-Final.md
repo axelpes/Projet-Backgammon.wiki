@@ -112,7 +112,7 @@ Enfin, on retourne ce coup.
 **_Prend en paramètre :_** 	int profondeur et temporaire<br/>
 **_Renvoie :_**	une évaluation de l’échiquier (float)<br/><br/>
 A chaque profondeur on change de joueur 0/1.<br/><br/> 
-Si on n’a pas attend la profondeur max=2 :
+`Si on n’a pas attend la profondeur max=2 :`
 * Prof =0 : On recherche les coups possibles du joueur (qui recherche à maximiser l’évaluation) grâce à la fonction trouve_coups.<br/>
 
 * Tant qu’on n’a pas fait tous les coups possibles:
@@ -122,9 +122,21 @@ Si on n’a pas attend la profondeur max=2 :
 
     Temporaire prend le max entre sa propre valeur et la nouvelle évaluation, si la profondeur est paire, ou le min pour une profondeur impaire. Ainsi à chaque profondeur on prend soit le min soit le max.
 
-Lorsque Prof==2
+`Lorsque Prof==2`
 * On évalue l’échiquier.
 
 Fin IA  
+# Bilan de l'avancement<br/>
+* La fonction trouve_coups_des fonctionne et permet de retrouver des coups pour l'IA à partir des dés qu'elle à reçue.<br/>
+Tested & Approuved
+* La fonction trouve_coup, en fonction des joueurs, cherche tous les coups possibles pour toutes les combinaisons de dés possibles.<br/> 
+Tested & Approuved
+* La fonction Evaluer fonctionne. Elle initialise correctement l'évaluation au début de la partie et s'adapte en fonction des déplacements de l'IA, ainsi qu'en fonction des déplacements du joueur.<br/> 
+Tested & Approuved
+* La fonction déjouer ne fonctionne pas. Cela provoque l'échec du backtrack. En effet, on n'arrive pas à revenir à la configuration de l'échiquier précédant l'appel de la fonction backtrack. Cela fausse tous les compteurs de l'échiquier. Ce problème est survenu lors de l'ajout de la gestion des pions mangés.
+* La fonction IA (Le Backtrack) est normalement correcte puisqu'elle fonctionnait avant l'ajout de la gestion des pions mangés.
+# Les difficultés rencontrées et les points forts du projet
+  
+
 
 
