@@ -143,8 +143,19 @@ Tested & Approuved
     * la 1ère difficulté a été de se souvenir des coups joués par l’ordinateur avec les dés. Ainsi nous avons pris le parti de faire une fonction pour l’ordinateur qui fera alors appel à l’IA pour trouver les évaluations pour chaque coup.
     * La 2ème difficulté a été de géré la temporaire pour se souvenir de l’évaluation précédente et ainsi faire le min ou le max en fonction de la profondeur. Nous avons donc eu besoin de l’initialiser à moins l’infini et de la passer en paramètre dans l’IA.
 
- 
- 
+**Points Forts:**
+La fonction Evaluation:
+* Pour faire fonctionne le min/max, il est indispensable que la progression de l'IA, mais aussi celle du joueur soient prisent en compte, pour pouvoir anticiper les coups du joueur. 
+* La difficulté réside dans le sens inverse des progressions des différents joueurs. 
+* La seconde difficulté fut de modéliser la progression. 
+* Nous avons choisi de faire la moyenne des rangs et de mesurer sa progression. 
+* la fonction renvoi la progression du joueur moins la progression de l'IA.
 
+# Ce que le projet nous a apporté
 
-
+L'élaboration de ce projet nous a permit de:
+* développer notre capacité à travailler en binôme.
+* de comprendre grâce à l’implémentation le backtrack et min/max.
+* comprendre le principe de l'IA.
+* prendre conscience de l'importance de la première phase de réflexion et d'élaboration de la structure de l'algorithme. Cette phase consiste à déterminer les structures de données et le premier algorithme.
+* nous mettre en situation de projet collaboratif et autonome.        
