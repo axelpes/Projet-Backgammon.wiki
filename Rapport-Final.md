@@ -1,4 +1,4 @@
-Ce rapport portera sur le projet Backgammon réalisé par Axel Pescha et Mélissa L’Hénoret pour le 10/02/2017. Ce compte rendu donnera une explication de notre programme et de nos choix pour réaliser un jeu de backgammon ave intelligence artificielle. Nous donnerons aussi des indications sur les difficultés rencontrées, les ponts forts de notre projet et ce qu’il nous aura apporté.
+Ce rapport portera sur le projet Backgammon réalisé par Axel Pescha et Mélissa L’Hénoret pour le 10/02/2017. Ce compte rendu donnera une explication de notre programme et de nos choix pour réaliser un jeu de backgammon avec intelligence artificielle. Nous donnerons aussi des indications sur les difficultés rencontrées, les ponts forts de notre projet et ce qu’il nous aura apporté.
 
 1. Algorithme
   * Les structures de données
@@ -9,7 +9,7 @@ Ce rapport portera sur le projet Backgammon réalisé par Axel Pescha et Méliss
 4. Ce que le projet nous a apporté  
 
 # Algorithme
-Pour l’affichage nous avons choisi de représenter le joueur en rouge où l’arrivée se situe en haut et l’ordinateur en blanc dont l’arrivée est en bas. De plus, pour le visuel nous avons affiché en deux lignes l’échiquier, une fonction ajustement_coord sert à ajuster les coordonnées rentrées par le joueur, pour qu’elles correspondent au tableau. Les pions gagnés sont affichés dans les cases à droite et les pions mangés en dessous de l’échiquier.
+Pour l’affichage nous avons choisi de représenter le joueur en blanc où l’arrivée se situe en haut et l’ordinateur en rouge dont l’arrivée est en bas. De plus, pour le visuel nous avons affiché en deux lignes l’échiquier, une fonction ajustement_coord sert à ajuster les coordonnées rentrées par le joueur, pour qu’elles correspondent au tableau. Les pions gagnés sont affichés dans les cases à droite et les pions mangés en dessous de l’échiquier.
 ## Structures de données
 **Échiquier :**  représenté par un tableau d'int    variable globale
 * Négatif: Ordinateur (joueur 0)
@@ -44,12 +44,12 @@ La fonction est utilisée par l’IA, afin de donner les coups directement possi
 ***
 ### Fonction trouve_coups :
 **_Prend en paramètre :_**	le pointeur sur le tableau de coups possibles<br/>
-**_Renvoi :_**	modifie le tableau « coups possibles » en donnant tous les coups possibles<br/> <br/> 
+**_Renvoie :_**	modifie le tableau « coups possibles » en donnant tous les coups possibles<br/> <br/> 
 La fonction est utilisée par le joueur et par l’IA à la profondeur 2 et 3 (prof=1, prof=2). Elle fonctionne pareille que la fonction trouve_coups_dés, sauf qu’elle recherche les coups possibles pour toutes les combinaisons de dés possibles.
 ***
 ### Fonction Evaluation :
 **_Prend en paramètre :_** 	aucun<br/>
-**_Renvoi :_**	l’évaluation de l’échiquier (float)<br/><br/>
+**_Renvoie :_**	l’évaluation de l’échiquier (float)<br/><br/>
 La note est égale à la progression du joueur moins la progression de l’ordinateur. Ainsi elle est égale à zéro à l’initialisation de l’échiquier.<br/><br/>
 **La logique :** <br/> 
 * Plus le joueur gagne, plus l’évaluation augmente 
@@ -65,7 +65,7 @@ Pour ces calculs il a fallu prendre en compte le sens de déplacement des joueur
 ***
 ### Rechercher pion :<br/>
 **_Prend en paramètre :_** 	 int rang<br/> 
-**_Renvoi :_**	int rang du pion suivant<br/><br/>
+**_Renvoie :_**	int rang du pion suivant<br/><br/>
 La fonction recherche le pion qui appartient au joueur en cours à partir d’une coordonnée.<br/>
 * Pour le joueur, la fonction recherche en décroissant cette coordonnée, jusqu’à tomber sur un positif. 
 * Pour l’ordinateur, elle recherche en augmentant cette coordonnée, jusqu’à tomber sur un négatif.
@@ -73,7 +73,7 @@ La fonction recherche le pion qui appartient au joueur en cours à partir d’un
 ***
 ### Fonction vérifie_règles :<br/>
 **_Prend en paramètre :_** 	un coup<br/>
-**_Renvoi :_**	booléen  0 pour faux ou 1 pour vrai<br/><br/>
+**_Renvoie :_**	booléen  0 pour faux ou 1 pour vrai<br/><br/>
 Pour chaque pion  (en fonction du joueur0/1) on teste :<br/>
 * Est-ce qu’il dépasse le tableau ?<br/>
 * Est-ce qu’il appartient au joueur en cours ?<br/>
@@ -82,7 +82,7 @@ Pour chaque pion  (en fonction du joueur0/1) on teste :<br/>
 ***
 ### Fonctions jouer et déjouer:<br/>
 **_Prend en paramètre :_** 	un coup<br/>
-**_Renvoi :_**	void (modifie l’échiquier)<br/><br/>
+**_Renvoie :_**	void (modifie l’échiquier)<br/><br/>
 Une fonction joue ou déjoue le coup en modifiant l’échiquier. Ces fonctions sont utilisées par l’IA ainsi que dans le gameplay. Ainsi l’IA joue réellement le coup même si le joueur ne le voit pas.
 
 ## Intelligence Artificielle
@@ -96,7 +96,7 @@ Nous avons eu besoin de trois tableaux de même taille (10 000):<br/>
 ***
 ### Fonction ordi_joue:<br/>
 **_Prend en paramètre :_** 	aucun<br/>
-**_Renvoi :_** 	un coup   (le coup qui sera joué par l’ordinateur)<br/><br/>
+**_Renvoie :_** 	un coup   (le coup qui sera joué par l’ordinateur)<br/><br/>
 On a lancé les dés donc on a 2 valeurs.<br/>
 On appelle la fonction trouve_coups_dés. Ces coups seront rangés dans le tableau après vérification.<br/><br/>
 Boucle tant qu’on n’a pas fait tous les coups possibles:
